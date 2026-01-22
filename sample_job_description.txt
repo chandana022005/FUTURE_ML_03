@@ -1,0 +1,36 @@
+# Sample Job Description for Testing
+
+## Senior Machine Learning Engineer
+
+### About the Role
+We are seeking an experienced Machine Learning Engineer to join our AI team. You will design, develop, and deploy ML models at scale.
+
+### Required Skills
+- 5+ years of experience in software development
+- Strong proficiency in Python
+- Experience with machine learning frameworks (TensorFlow, PyTorch, scikit-learn)
+- Knowledge of SQL and NoSQL databases
+- Experience with cloud platforms (AWS, Azure, or GCP)
+- Proficiency in Docker and Kubernetes
+- Git version control
+
+### Preferred Skills
+- Master's degree in Computer Science or related field
+- Experience with NLP
+- Knowledge of MLOps best practices
+- Experience with big data technologies (Spark, Hadoop)
+- Published research papers or open-source contributions
+
+### Responsibilities
+- Design and implement ML models for production
+- Collaborate with data scientists and engineers
+- Deploy models using Docker and Kubernetes
+- Monitor and optimize model performance
+- Lead technical discussions and code reviews
+
+### Education
+Bachelor's degree in Computer Science, Engineering, or related field required
+Master's degree preferred
+
+### Experience
+Minimum 5 years in software/ML engineering roles

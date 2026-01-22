@@ -1,0 +1,41 @@
+Bob Chen
+bob.chen@email.com | +1-555-987-6543
+
+OBJECTIVE
+Software Engineer seeking opportunities in machine learning and data science
+
+SKILLS
+Programming Languages: Python, JavaScript, C++
+Frameworks: Django, React, Flask
+Databases: MySQL, PostgreSQL, MongoDB
+Tools: Git, Docker
+
+WORK EXPERIENCE
+
+Software Engineer - WebTech Solutions
+March 2021 - Present
+- Developed web applications using Django and React
+- Created REST APIs for mobile applications
+- Managed MySQL databases
+- Participated in agile development process
+
+Junior Developer - StartupXYZ
+July 2019 - Feb 2021
+- Built frontend interfaces with JavaScript
+- Integrated third-party APIs
+- Fixed bugs and implemented new features
+- Worked with Git for version control
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, 2019
+
+ONLINE COURSES
+- Machine Learning Specialization (Coursera)
+- Deep Learning (Udemy)
+- Data Structures and Algorithms
+
+PERSONAL PROJECTS
+- Weather Prediction App (Python, Flask)
+- Task Management System (Django, PostgreSQL)
+- Portfolio Website (React, Node.js)

@@ -1,0 +1,50 @@
+Alice Johnson
+alice.johnson@email.com | (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Senior Machine Learning Engineer with 6 years of experience designing and implementing ML solutions.
+Expert in Python, TensorFlow, and cloud platforms.
+
+TECHNICAL SKILLS
+Programming: Python, Java, R
+ML Frameworks: TensorFlow, PyTorch, scikit-learn, Keras
+Data Tools: Pandas, NumPy, SQL, Spark
+Cloud: AWS, Docker, Kubernetes
+Tools: Git, JIRA, Jenkins
+
+SOFT SKILLS
+Leadership, Problem Solving, Communication, Teamwork
+
+PROFESSIONAL EXPERIENCE
+
+Senior ML Engineer - TechCorp Inc.
+June 2020 - Present
+- Led team of 5 engineers developing NLP models for customer sentiment analysis
+- Deployed ML models on AWS using Docker and Kubernetes
+- Improved model accuracy by 25% through feature engineering
+- Implemented CI/CD pipelines for model deployment
+
+Machine Learning Engineer - DataSoft Solutions
+Jan 2018 - May 2020
+- Built recommendation systems using collaborative filtering
+- Developed computer vision models for product classification
+- Worked with large datasets using Spark and SQL
+- Collaborated with cross-functional teams
+
+EDUCATION
+Master of Science in Computer Science
+Stanford University, 2017
+Focus: Machine Learning and AI
+
+Bachelor of Technology in Computer Science
+MIT, 2015
+
+CERTIFICATIONS
+- AWS Certified Machine Learning - Specialty
+- TensorFlow Developer Certificate
+- Certified Scrum Master
+
+PROJECTS
+- Customer Churn Prediction System (Python, scikit-learn)
+- Real-time Object Detection API (TensorFlow, Docker)
+- Recommendation Engine for E-commerce (Python, Spark)

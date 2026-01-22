@@ -1,0 +1,52 @@
+Carol Martinez
+carol.martinez@email.com | (555) 456-7890
+
+PROFILE
+Data Scientist with 4 years of experience in predictive analytics and machine learning
+
+CORE COMPETENCIES
+• Python, R, SQL
+• Machine Learning (scikit-learn, XGBoost)
+• Data Visualization (Tableau, Plotly)
+• Statistical Analysis
+• Big Data (Spark, Hadoop)
+
+PROFESSIONAL EXPERIENCE
+
+Data Scientist - Analytics Corp
+Sep 2020 - Current
+• Developed ML models for customer segmentation (achieved 85% accuracy)
+• Created interactive dashboards using Tableau
+• Performed A/B testing and statistical analysis
+• Built ETL pipelines for data processing
+• Collaborated with business teams to define KPIs
+
+Data Analyst - Finance Inc.
+Jun 2019 - Aug 2020
+• Analyzed financial data using SQL and Python
+• Created predictive models for risk assessment
+• Generated reports and visualizations
+• Cleaned and preprocessed large datasets
+
+EDUCATION
+Master of Science in Data Science
+University of Washington, 2019
+
+Bachelor of Arts in Mathematics
+UCLA, 2017
+
+TECHNICAL SKILLS
+Programming: Python, R, SQL
+ML Libraries: scikit-learn, XGBoost, pandas, numpy
+Visualization: Tableau, Power BI, Plotly, matplotlib
+Databases: MySQL, PostgreSQL
+Big Data: Spark, Hadoop
+
+CERTIFICATIONS
+• Google Data Analytics Professional Certificate
+• IBM Data Science Professional Certificate
+
+ACHIEVEMENTS
+• Published research paper on predictive modeling
+• Won company hackathon for innovative ML solution
+• Mentored 3 junior analysts

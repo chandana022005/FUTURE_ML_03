@@ -1,0 +1,98 @@
+David Kumar
+david.kumar@email.com | +1-555-789-0123 | LinkedIn: linkedin.com/in/davidkumar
+
+PROFESSIONAL SUMMARY
+Senior Machine Learning Engineer with 7+ years of experience designing, developing, and deploying production-grade ML models. Expert in Python, TensorFlow, PyTorch, and cloud platforms (AWS, Azure, GCP). Proven track record in leading ML projects from conception to deployment using MLOps best practices.
+
+TECHNICAL SKILLS
+Programming Languages: Python, Java, Scala, SQL
+ML Frameworks: TensorFlow, PyTorch, scikit-learn, Keras, XGBoost
+Cloud Platforms: AWS (SageMaker, EC2, Lambda), Azure (ML Studio), GCP (Vertex AI)
+DevOps & Tools: Docker, Kubernetes, Git, Jenkins, CI/CD, MLflow
+Big Data: Apache Spark, Hadoop, Kafka, Airflow
+Databases: PostgreSQL, MySQL, MongoDB, Redis, Cassandra
+NLP Tools: NLTK, spaCy, Transformers, BERT, GPT
+MLOps: Model versioning, A/B testing, monitoring, automated retraining
+
+SOFT SKILLS
+Leadership, Team Collaboration, Technical Communication, Problem Solving, Mentoring
+
+PROFESSIONAL EXPERIENCE
+
+Senior Machine Learning Engineer | TechVision AI
+March 2021 - Present (3 years)
+• Led team of 5 ML engineers in developing NLP models for customer sentiment analysis
+• Deployed production ML models on AWS using Docker and Kubernetes, serving 10M+ requests/day
+• Implemented MLOps pipelines reducing model deployment time from weeks to hours
+• Designed and deployed recommendation engine using collaborative filtering and deep learning
+• Optimized model performance achieving 35% latency reduction and 20% cost savings
+• Conducted code reviews and technical discussions for ML architecture decisions
+• Technologies: Python, TensorFlow, PyTorch, AWS, Docker, Kubernetes, Git
+
+Machine Learning Engineer | DataCorp Solutions
+June 2018 - February 2021 (2 years 9 months)
+• Developed computer vision models for real-time object detection (95% accuracy)
+• Built ETL pipelines processing 5TB+ data daily using Apache Spark and Airflow
+• Deployed models to production using Docker containers and Kubernetes orchestration
+• Collaborated with data scientists and software engineers on cross-functional projects
+• Implemented automated testing and monitoring for ML models
+• Technologies: Python, scikit-learn, Spark, Hadoop, PostgreSQL, Docker, Git
+
+Junior ML Engineer | AI Innovations Inc.
+January 2017 - May 2018 (1 year 5 months)
+• Developed predictive models for customer churn using machine learning algorithms
+• Built data preprocessing pipelines and feature engineering workflows
+• Participated in agile development process and daily standups
+• Technologies: Python, scikit-learn, SQL, Git
+
+EDUCATION
+
+Master of Science in Computer Science
+Stanford University | 2016
+Specialization: Artificial Intelligence and Machine Learning
+GPA: 3.9/4.0
+Thesis: "Deep Learning Approaches for Natural Language Understanding"
+
+Bachelor of Science in Computer Engineering
+University of California, Berkeley | 2014
+GPA: 3.8/4.0
+
+CERTIFICATIONS
+• AWS Certified Machine Learning - Specialty (2023)
+• Azure AI Engineer Associate (2022)
+• Google Cloud Professional ML Engineer (2022)
+• Certified Kubernetes Administrator (CKA) (2021)
+• TensorFlow Developer Certificate (2020)
+
+PUBLICATIONS & CONTRIBUTIONS
+• Published paper: "Scalable NLP Models for Enterprise Applications" - ACM Conference 2023
+• Contributor to TensorFlow open-source project (200+ commits)
+• Medium blog: Technical articles on MLOps with 50K+ readers
+• Speaker at PyCon 2023: "Production ML Systems at Scale"
+
+PROJECTS
+
+Real-time Fraud Detection System
+• Built ML model detecting fraudulent transactions with 99.2% accuracy
+• Deployed on AWS Lambda with sub-100ms response time
+• Technologies: Python, XGBoost, AWS, Docker, Kubernetes
+
+NLP-based Chatbot Platform
+• Developed conversational AI using BERT and GPT-3
+• Scaled to handle 100K+ concurrent users
+• Technologies: Python, Transformers, PyTorch, Azure, Kubernetes
+
+ACHIEVEMENTS
+• Led migration of legacy ML systems to cloud-native architecture (AWS/Azure)
+• Reduced ML model training time by 60% through distributed computing
+• Mentored 8 junior engineers and interns
+• Won company hackathon for innovative ML solution (2022)
+• Patent pending: "Automated Model Retraining System"
+
+LANGUAGES
+English (Native), Spanish (Intermediate), Hindi (Native)
+
+PROFESSIONAL MEMBERSHIPS
+• Member, Association for Computing Machinery (ACM)
+• Member, IEEE Computer Society
+• Active participant in ML research community
