@@ -138,3 +138,4 @@ data/processed/
 !sample_resumes/*.txt
 !outputs/results/*.csv
 !outputs/results/*.txt
+outputs/videos/*.mp4 
